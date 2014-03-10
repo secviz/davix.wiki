@@ -7,7 +7,8 @@
 === Important install locations ===
  * /usr/local/bin
 === Example ===
- 1. Sniff some network traffic as described in tool chapters tcpdump (C) or Wireshark (CV) and save it as sniff.cap
+ 1. Sniff some network traffic as described in tool chapters tcpdump (C) or 
+    Wireshark (CV) and save it as sniff.cap
 < INSERT IMAGE >
  2. Open a console.
  3. To reassemble content from traffic execute:
