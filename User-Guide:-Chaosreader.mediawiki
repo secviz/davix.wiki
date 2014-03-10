@@ -1,5 +1,7 @@
 === Purpose ===
- * The tool allows reassembly of content in network traffic capture files. The extracted information is then made available as HTML report where the individual content elements can be accessed.
+ * The tool allows reassembly of content in network traffic capture files. 
+   The extracted information is then made available as HTML report where the 
+   individual content elements can be accessed.
 === Links ===
  * Homepage http://chaosreader.sourceforge.net/
 === Important install locations ===
