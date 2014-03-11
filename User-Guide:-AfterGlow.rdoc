@@ -19,5 +19,3 @@
  6. To render the sniff.dot into a GIF file use the command:
        neato -Tpng -o sniff.png sniff.dot
  7. To view the result open GQview with command: gqview
-
-< Insert Image >
