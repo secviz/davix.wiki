@@ -1,0 +1,14 @@
+=== Purpose
+ * Generation and display of two-dimensional link graphs.
+=== Links
+ * Homepage: http://www.cytoscape.org/
+ * Tutorial: http://cytoscape.org/cgi-bin/moin.cgi/Presentations
+=== Important install locations
+ * /usr/local/bin
+ * /usr/local/lib/cytoscape
+ * /usr/local/share/cytoscape
+=== Example
+ 1. Start Cytoscape through the KDE start menu.
+ 2. In the file open dialog navigate to: /usr/local/share/cytoscape/sampleData
+ 3. Open the sample graph in this directory, e.g. galFiltered.cys
+ 4. The data is then rendered.
