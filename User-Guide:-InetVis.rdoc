@@ -1,0 +1,14 @@
+=== Purpose
+ * Real-time visualization of network traffic as a three-dimensional scatter plot.
+=== Links
+ * Homepage http://www.cs.ru.ac.za/research/g02v2468/inetvis.html
+=== Important install locations
+ * /usr/local/bin
+ * /usr/local/share/inetvis
+=== Example
+ 1. Start InetVis through the KDE start menu.
+ 2. In the InetVis Control Panel select the menu Mode\Monitor Local Host. Due
+to a bug in the application you have to select the menu even when the flag is
+already set. Otherwise you will not be able to monitor live traffic.
+ 3. Then open the browser and do some surfing in the Internet. In the 3D scatter
+plot window you will see dots appear.
