@@ -17,3 +17,5 @@
  5. To load some sample data set select in the window menu Data\Data in packages\Read data set from an attached package...
  6. Double click on the entry datasets.
  7. To visualize, select Graph\Histogram... in the main window menu.
+ 8. In the Histogram configuration dialog select the variable you want to visualize, e.g. height, and then acknowledge the dialog.
+ 9. The histogram is now plotted.
