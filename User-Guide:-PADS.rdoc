@@ -4,11 +4,11 @@
  * Homepage http://passive.sourceforge.net/
 === Important install locations
  * /etc/rc.d/rc.pads
-· /usr/local/etc
-· /usr/local/bin
-· /usr/local/share/pads/
+ * /usr/local/etc
+ * /usr/local/bin
+ * /usr/local/share/pads/
 === Log directory
-· /var/log/pads
+ * /var/log/pads
 === Example
  1. Open a console.
  2. To start the PADS daemon execute the command:
