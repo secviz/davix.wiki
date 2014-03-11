@@ -1,0 +1,19 @@
+=== Purpose
+ * Generation of all kinds of charts.
+=== Links
+ * Homepage http://ploticus.sourceforge.net/doc/welcome.html
+ * Prefab Handbook http://ploticus.sourceforge.net/doc/prefabs.html
+=== Important install locations
+ * /usr/local/bin
+ * /usr/local/share/ploticus
+=== Example
+ 1. Open a console.
+ 2. Create a file data.csv with following content:
+    Dogs,10
+    Cats,20
+    Birds,25
+    Spiders,10
+    Rats,5
+    Mice,40
+ 3. To generate a pie chart execute the command: 
+    pl -prefab pie values=2 labels=1 data=data.csv delim=comma
