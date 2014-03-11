@@ -1,0 +1,17 @@
+=== Purpose
+ * Visualizes data with different graphs and allows brushing.
+=== Links
+ * Homepage: http://www.ggobi.org/
+ * Manual: /usr/local/share/ggobi/manual/manual.pdf
+ * XML Input Format: /usr/local/share/ggobi/manual/xml.pdf
+=== Important install locations
+ * /etc/xdg/ggobi
+ * /usr/local/bin
+ * /usr/local/share/ggobi
+=== Example
+ 1. Start GGobi through the KDE start menu.
+ 2. In the file open dialog navigate to: /usr/local/share/ggobi/data
+ 3. Open one of the graphs in this directory, e.g. Shipman.csv
+ 4. In the window menu select Display\New Parallel Coordinate Display.
+ 5. Activate the scatter plot window and the select Interaction\Brush in the main window menu.
+ 6. Now you can move the yellow box around in the scatter plot and see how the selection behaves in the other graph.
