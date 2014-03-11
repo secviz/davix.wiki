@@ -9,13 +9,9 @@
 === Example
  1. Sniff some network traffic as described in tool chapters tcpdump (C) or 
     Wireshark (CV) and save it as sniff.cap
-< INSERT IMAGE >
  2. Open a console.
  3. To reassemble content from traffic execute:
        chaosreader sniff.cap
-< INSERT IMAGE > 
  4. Then open the generated report in Firefox using:
        firefox index.html
-< INSERT IMAGE >
  5. To get an overview of all reassembled images press the ink Image Report.
-< INSERT IMAGE >
