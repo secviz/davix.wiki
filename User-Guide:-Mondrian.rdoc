@@ -1,0 +1,17 @@
+=== Purpose
+ * Generation and display of a variety of charts that are linked.
+=== Links
+ * Homepage http://rosuda.org/Mondrian/
+=== Important install locations
+ * /usr/local/bin
+ * /usr/local/lib/mondrian
+ * /usr/local/share/mondrian
+=== Example
+ 1. Start Mondrian through the KDE start menu.
+ 2. From the window menu select File\Open and open any one of the files found in the directory /usr/local/share/mondrian/, e.g. Pollen.txt.
+ 3. In the Mondrian main window select any columns you like.
+ 4. In the window menu select Plot\Histogram. Two histogram windows should appear.
+ 5. In the window menu select Plot\Scatterplot. A graph with a scatter plot should appear.
+ 6. You can now select a bar in the histogram and see how the selected data is represented in the other graphs.
+
+
