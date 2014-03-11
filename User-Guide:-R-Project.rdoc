@@ -1,0 +1,19 @@
+=== Purpose
+ * Tool for statistical analysis that offers a great variety of graphing capabilities.
+=== Links
+ * Homepage http://www.r-project.org/
+ * Introduction http://cran.r-project.org/doc/manuals/R-intro.html
+ * Manual http://cran.r-project.org/manuals.html
+=== Important install locations
+ * /usr/local/bin
+ * /usr/local/lib/R
+=== Example
+ 1. Start R Project through the KDE start menu.
+ 2. After receiving the R command prompt you can start the demo by executing:
+    demo(graphics())
+ 3. Step through the demo by pressing ENTER.
+ 4. When you are back on the R command prompt you can start R Commander by executing the command:    
+    library("Rcmdr")
+ 5. To load some sample data set select in the window menu Data\Data in packages\Read data set from an attached package...
+ 6. Double click on the entry datasets.
+ 7. To visualize, select Graph\Histogram... in the main window menu.
