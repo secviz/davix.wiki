@@ -1,0 +1,14 @@
+=== Purpose
+ * A visualization framework that allows you to program visualizations in Java style language and provides a runtime environment to view these programs.
+=== Links
+ * Homepage http://processing.org/
+=== Important install locations
+ * /usr/local/bin
+ * /usr/local/lib/processing/
+ * /usr/local/share/processing/
+=== Example
+ 1. Start Processing through the KDE start menu.
+ 2. From the window menu select File\Open... and open any one of the PBE files found in the subdirectories of /usr/local/share/processing/examples, e.g. Perspective.pde
+ 3. The source code is now loaded into the Processing workbench.
+ 4. Press the Play button in the workbench tool bar to start visualization.
+ 5. Press the Stop button in the workbench tool bar to stop visualization.
