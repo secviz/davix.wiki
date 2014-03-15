@@ -1,9 +1,0 @@
-=== Purpose
- * FlowTag is an interactive network trace viewer. 
-
-=== Links
- * Homepage http://chrislee.dhs.org/projects/flowtag.html
- 
-=== Important install locations
- 
-=== Example
