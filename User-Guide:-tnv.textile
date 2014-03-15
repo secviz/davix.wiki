@@ -1,0 +1,29 @@
+h4. Version
+
+v0.3.9
+
+h4. Site
+
+"tnv.sourceforge.net":http://tnv.sourceforge.net/
+
+h4. Summary
+
+Time based analysis of network traffic.
+
+h4. Links
+
+"tnv: Quick Start":http://tnv.sourceforge.net/start.php
+
+h4. How to Get it Working
+
+* Start tnv through the KDE start menu.
+* Acknowledge the startup dialog by pressing the button Begin using TNV.
+* In the upcoming dialog set your local network IP range, in our example it is 192.168.16.0 with the network mask 255.255.255.0.
+* In the Open Database Connection dialog select Embedded.
+* In the window menu select Capture\Capture Packets...
+* In the Capture Packets dialog select the network interface you want to monitor, e.g. eth0.
+* Open Firefox and do some surfing.
+* When you are done press the Stop capture button in tnv.
+* The graph is rendered.
+
+h4. Comments
