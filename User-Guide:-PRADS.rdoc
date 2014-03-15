@@ -1,0 +1,10 @@
+=== Purpose
+ * Is a `Passive Real-time Asset Detection System`
+ * It passively listen to network traffic and gathers information on hosts and services it sees on the network. 
+
+=== Links
+ * Homepage http://gamelinux.github.io/prads/
+
+=== Important install locations
+ 
+=== Example
