@@ -1,0 +1,10 @@
+=== Purpose
+ * GNU Octave is a high-level interpreted language, primarily intended for numerical computations.
+ * The Octave language is quite similar to Matlab so that most programs are easily portable.
+
+=== Links
+ * Homepage https://www.gnu.org/software/octave
+
+=== Important install locations
+ 
+=== Example
