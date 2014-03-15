@@ -1,0 +1,19 @@
+h4. Version
+
+v0.0.9
+
+h4. Site
+ 
+"packages.debian.org/sid/udns-utils":https://packages.debian.org/sid/udns-utils
+
+h4. Summary
+
+Several DNS-related utilities built on top of udns library.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for udns-utils.
+
+h4. How to Get it Working
+
+h4. Comments

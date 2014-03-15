@@ -1,7 +1,0 @@
-=== Purpose
- * Several DNS-related utilities built on top of udns library
-=== Links
- * https://packages.debian.org/sid/udns-utils
-=== Important install locations
- 
-=== Example
