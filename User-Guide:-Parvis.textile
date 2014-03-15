@@ -1,0 +1,28 @@
+h4. Version
+
+v0.3.1
+
+h4. Site
+
+"www.mediavirus.org/parvis":http://www.mediavirus.org/parvis/
+
+h4. Summary
+
+Rendering of data as parallel coordinate display.
+
+h4. Links
+
+"Parvis Introduction":http://www.mediavirus.org/parvis/introduction.html
+"Parvis Documentation":http://www.mediavirus.org/parvis/documentation.html
+
+h4. How to Get it Working
+
+* Start Parvis through the KDE start menu.
+* In the window menu select File\Open.
+* In the file open dialog navigate to: <pre>/usr/local/share/parvis/data</pre>
+* Open one of the graphs in this directory, e.g. voyager.stf.
+* In the toolbar press the Brush button.
+* Now you can select lines you want to inspect in more detail. When you select you do not select single lines. Instead you define an angle.
+* To make a new selection, press the Reset All button in the toolbar.
+
+h4. Comments
