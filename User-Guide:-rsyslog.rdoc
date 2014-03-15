@@ -1,7 +1,0 @@
-=== Purpose
- * RSYSLOG is the rocket-fast system for log processing.
-=== Links
- * Homepage http://www.rsyslog.com/
-=== Important install locations
- 
-=== Example

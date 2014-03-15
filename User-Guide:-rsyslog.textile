@@ -1,0 +1,16 @@
+h4. Version
+
+v7.6.1
+
+h4. Site
+ 
+"www.rsyslog.com":http://www.rsyslog.com/
+
+h4. Summary
+
+rsyslog is the rocket-fast system for log processing.
+
+h4. How to Get it Working
+
+h4. Comments
+
