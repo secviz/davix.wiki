@@ -1,9 +1,0 @@
-=== Purpose
- * nfdump Reads the netflow data from the files stored by nfcapd 
-
-=== Links
- * http://nfdump.sourceforge.net/
-
-=== Important install locations
- 
-=== Example
