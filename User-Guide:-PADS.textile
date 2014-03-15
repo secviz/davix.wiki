@@ -1,0 +1,25 @@
+h4. Version
+
+v1.2
+
+h4. Site
+
+"passive.sourceforge.net":http://passive.sourceforge.net/ 
+
+h4. Summary
+
+PADS allows to passively instrument hosts on the network and their services.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for pads.
+
+h4. How to Get it Working
+
+* Open a console.
+* To start the PADS daemon execute the command: <pre>sh /etc/rc.d/rc.pads start</pre>
+* The assets are recorded in a log file. To view the assets, tail this log file with following command: <pre>tail -f /var/log/pads/assets.csv</pre>
+* Generate some traffic with Firefox to get the PADS log file populated with information.
+* To stop the PADS daemon execute the command: <pre>sh /etc/rc.d/rc.pads stop</pre>
+
+h4. Comments
