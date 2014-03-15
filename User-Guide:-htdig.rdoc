@@ -1,9 +1,0 @@
-=== Purpose
- * The ht://Dig system is a complete indexing and searching system for a domain or intranet
-
-=== Links
- * Homepage http://www.htdig.org/
-
-=== Important install locations
- 
-=== Example
