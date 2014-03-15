@@ -1,7 +1,0 @@
-=== Purpose
- * rumint is an open source network and security visualization tool
-=== Links
- * Homepage http://www.rumint.org/
-=== Important install locations
- 
-=== Example

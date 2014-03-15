@@ -1,0 +1,25 @@
+h4. Version
+
+v2.14
+
+h4. Site
+
+"www.rumint.org":http://www.rumint.org/
+
+h4. Summary
+
+Visualization of real-time and recorded network captures. Since rumint is running in Wine sniffing of real-time traffic is not supported.
+
+h4. How to Get it Working
+
+* Since rumint is running in Wine, it is not possible to capture live network traffic. 
+Therefore you have to capture the traffic with Wireshark or tcpdump.
+* Start rumint through the KDE start menu.
+* In the window menu select File\Load PCAP Dataset.
+* In the file open dialog navigate to your capture file and open it.
+* In the window menu select View\Scatter Plot and then View\Parallel Plot.
+* In the window Scatter Plot select Source IP in the X-axis and Dest IP in the Y-axis.
+* In the window Parallel Coordinate Plot select TCP Source Port on the left hand side and TCP Dest Port on right hand side.
+* Press the play button to start visualizing the network traffic.
+
+h4. Comments
