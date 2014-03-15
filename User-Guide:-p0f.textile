@@ -1,0 +1,29 @@
+h4. Version
+
+v2.0.8
+
+h4. Site
+
+"lcamtuf.coredump.cx/p0f3":http://lcamtuf.coredump.cx/p0f3/
+
+h4. Summary
+
+Identification of a remote host's operating system.
+
+h4. Command Line Quick Start
+
+<pre>
+Example:	p0f -i eth0 -o p0f.log
+
+Manual:		p0f --help
+		man p0f
+</pre>
+
+h4. How to Get it Working
+
+* Open a console.
+* Execute command: <pre>p0f</pre>
+* Open Firefox and surf to some site.
+* The output of p0f reads.
+
+h4. Comments
