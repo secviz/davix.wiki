@@ -1,9 +1,0 @@
-=== Purpose
- * dns_browse is a GUI front-end to dns_tree. It allows point-and-click DNS browsing and makes it easy to expand/compress hierarchies in one or more DNS zones.
- 
-=== Links
- * https://packages.debian.org/sid/dns-browse
-
-=== Important install locations
- 
-=== Example

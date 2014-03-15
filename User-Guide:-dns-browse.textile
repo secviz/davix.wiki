@@ -1,0 +1,19 @@
+h4. Version
+
+v1.9
+
+h4. Site
+ 
+"packages.debian.org/sid/dns-browse":https://packages.debian.org/sid/dns-browse
+
+h4. Summary
+
+dns_browse is a GUI front-end to dns_tree. It allows point-and-click DNS browsing and makes it easy to expand/compress hierarchies in one or more DNS zones.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for dns_browse.
+
+h4. How to Get it Working
+
+h4. Comments
