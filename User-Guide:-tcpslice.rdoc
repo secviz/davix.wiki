@@ -1,0 +1,7 @@
+=== Purpose
+ * Tcpslice  is  a  program  for extracting portions of packet-trace files generated using tcpdump(l)'s -w flag.
+=== Links
+ * Homepage http://www.tcpdump.org/manpages/tcpslice.1.txt
+=== Important install locations
+ 
+=== Example
