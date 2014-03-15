@@ -1,0 +1,25 @@
+h4. Version
+
+v0.94
+
+h4. Site
+
+"chaosreader.sourceforge.net":http://chaosreader.sourceforge.net/
+
+h4. Summary
+
+The tool allows reassembly of content in network traffic capture files. The extracted information is then made available as HTML report where the individual content elements can be accessed.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for chaosreader.
+
+h4. How to Get it Working
+
+* Sniff some network traffic as described for tcpdump or Wireshark and save it as sniff.cap
+* Open a console.
+* To reassemble content from traffic execute: <pre>chaosreader sniff.cap</pre>
+* Then open the generated report in Firefox using: <pre>firefox index.html</pre>
+* To get an overview of all reassembled images press the ink Image Report.
+
+h4. Comments
