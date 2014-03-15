@@ -1,0 +1,38 @@
+h4. Version
+
+v1.6.4
+
+h4. Site
+ 
+"afterglow.sourceforge.net":http://afterglow.sourceforge.net/
+
+h4. Summary
+
+* Tool to convert CSV input to a DOT graph description. AfterGlow takes a configuration file that configures how the nodes and edges are represented in the DOT file. The DOT file can then be graphed via Graphviz.
+* In addition to the main tool, AfterGlow ships a set of tools to convert CSV data into data formats that can be used with other visualization tools.
+* Includes capper.pl script from Raffael Marty's book "Applied Security Visualization".
+
+h4. Links
+
+"AfterGlow 1.x Manual":http://afterglow.sourceforge.net/manual.html
+
+h4. Command Line Quick Start
+
+<pre>
+Example:	echo -e "a,b\nc,d\nc,e" > test.csv
+		cat test.csv | afterglow.pl | neato -Tgif -o test.gif
+
+Manual:		afterglow.pl -h
+</pre>
+
+h4. How to Get it Working
+
+* Open a console.
+* First a CSV file of sniffed network traffic has to be generated using the command: <pre>tcpdump -vttttnneli eth0 | tcpdump2csv.pl "sip dip dport" > sniff.csv</pre>
+* Open Firefox and do some extended surfing.
+* Press Ctrl-C in the console window where tcpdump is running.
+* To transform the CSV file to a GraphViz dot file execute: <pre>cat sniff.csv | afterglow.pl > sniff.dot</pre>
+* To render the sniff.dot into a GIF file use the command: <pre>neato -Tpng -o sniff.png sniff.dot</pre>
+* To view the result open GQview with command: <pre>gqview</pre>
+
+h4. Comments
