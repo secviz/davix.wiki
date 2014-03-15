@@ -1,0 +1,19 @@
+h4. Version
+
+v1.00
+
+h4. Site
+ 
+"silicone.homelinux.org/projects/netsed":http://silicone.homelinux.org/projects/netsed/ 
+
+h4. Summary
+
+netsed is a network packet stream editor.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for netsed.
+
+h4. How to Get it Working
+
+h4. Comments
