@@ -1,9 +1,0 @@
-=== Purpose
- * dnstop is a libpcap application (ala tcpdump) that displays various tables of DNS traffic on your network.
-
-=== Links
- * Homepage http://dns.measurement-factory.com/tools/dnstop/
- 
-=== Important install locations
- 
-=== Example

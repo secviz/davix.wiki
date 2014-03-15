@@ -1,0 +1,19 @@
+h4. Version
+
+20080321
+
+h4. Site
+ 
+"dns.measurement-factory.com/tools/dnstop":http://dns.measurement-factory.com/tools/dnstop/
+
+h4. Summary
+
+dnstop is a libpcap application (ala tcpdump) that displays various tables of DNS traffic on your network.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for dnstop.
+
+h4. How to Get it Working
+
+h4. Comments
