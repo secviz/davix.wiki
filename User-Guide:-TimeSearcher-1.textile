@@ -1,0 +1,24 @@
+h4. Version
+
+v1.3.7
+
+h4. Site
+
+"www.cs.umd.edu/hcil/timesearcher":http://www.cs.umd.edu/hcil/timesearcher/
+
+h4. Summary
+
+Analysis of time series data.
+
+h4. Links
+
+"TimeSearcher User's Manual":http://www.cs.umd.edu/hcil/timesearcher/docs/index.html
+
+h4. How to Get it Working
+
+* Start Timesearcher 1 through the KDE start menu.
+* In the file dialog click the browse button and navigate to: <pre>/usr/local/share/timesearcher1/data</pre>
+* Open one of the graphs in this directory, e.g. 52weeks.tqd.
+* The graph is shown.
+
+h4. Comments
