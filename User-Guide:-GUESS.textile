@@ -1,0 +1,26 @@
+h4. Version
+
+v1.0.3
+
+h4. Site
+
+"graphexploration.cond.org":http://graphexploration.cond.org/index.html
+
+h4. Summary
+
+Display and interaction with two-dimensional link graphs. Has the capability to use a scripting language to process graphs.
+
+h4. Links
+
+"Manual":http://guess.wikispot.org/manual
+
+h4. How to Get it Working
+
+* Start GUESS through the KDE start menu.
+* Click the button Load GDF/GraphML.
+* In the file dialog click the browse button (the one with the three dots) and navigate to: <pre>/usr/local/share/guess/</pre>
+* In the drop down list Files of Type select All Files.
+* Open one of the graphs in this directory, e.g. sample.gdf.
+* Acknowledge all the dialogs and wait for the graph to be loaded.
+
+h4. Comments
