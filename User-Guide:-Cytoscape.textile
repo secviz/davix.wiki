@@ -1,0 +1,24 @@
+h4. Version
+
+v3.0.2
+
+h4. Site
+
+"www.cytoscape.org":http://www.cytoscape.org/
+
+h4. Summary
+
+Generation and display of two-dimensional link graphs.
+
+h4. Links
+
+"Tutorial: Introduction to Cytoscape 3":http://opentutorials.cgl.ucsf.edu/index.php/Tutorial:Introduction_to_Cytoscape_3
+
+h4. How to Get it Working
+
+* Start Cytoscape through the KDE start menu.
+* In the file open dialog navigate to: <pre>/usr/local/share/cytoscape/sampleData</pre>
+* Open the sample graph in this directory, e.g. galFiltered.cys
+* The data is then rendered.
+
+h4. Comments
