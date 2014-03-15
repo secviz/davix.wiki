@@ -1,0 +1,56 @@
+h4. Version
+
+v2.41
+
+h4. Site
+
+"ploticus.sourceforge.net":http://ploticus.sourceforge.net/
+
+h4. Summary
+
+Generation of all kinds of charts.
+
+h4. Links
+
+"Prefabs Handbook":http://ploticus.sourceforge.net/doc/prefabs.html
+
+h4. Command Line Quick Start
+
+<pre>
+Example:	pl example.ploticus -o example.png
+
+example.ploticus:
+		#proc getdata
+		file: data.ploticus
+		fieldnames: time amount
+		#proc areadef
+		   xscaletype: time hh:mm:ss
+		   xrange: 13:39:14 13:39:30
+		   yrange: 0 30
+		#proc xaxis
+		   stubs: inc 2 seconds
+		   minorticinc: 1 second
+		   stubformat: ss
+		#proc yaxis
+		  stubs: inc 10
+		  grid: color=orange
+		#proc scatterplot
+		xfield: time
+		yfield: amount
+</pre>
+
+h4. How to Get it Working
+
+* Open a console.
+* Create a file data.csv with following content:
+  <pre>
+    Dogs,10
+    Cats,20
+    Birds,25
+    Spiders,10
+    Rats,5
+    Mice,40
+ </pre>
+* To generate a pie chart execute the command: <pre>pl -prefab pie values=2 labels=1 data=data.csv delim=comma</pre>
+
+h4. Comments
