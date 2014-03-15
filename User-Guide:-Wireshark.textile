@@ -1,0 +1,27 @@
+h4. Version
+
+v1.6.7
+
+h4. Site
+
+"www.wireshark.org":http://www.wireshark.org/
+
+h4. Summary
+
+Capturing and dissecting network traffic.
+
+h4. Links
+
+"Wireshark User's Guide":http://www.wireshark.org/docs/wsug_html/
+
+h4. How to Get it Working
+
+* Start Wireshark through the KDE start menu.
+* Select menu Capture\Options.
+* In the field Interface select the network interface you want to sniff.
+* Press the Start button.
+* The network traffic is now recorded.
+* To stop recording select the window menu Capture\Stop.
+* In the center window frame you can now navigate through the dissected protocol layers.
+
+h4. Comments
