@@ -1,0 +1,29 @@
+h4. Version
+
+v3.0.6
+
+h4. Site
+
+"qosient.com/argus":http://qosient.com/argus/
+
+h4. Summary
+
+Captures and analyze network transaction information.
+
+h4. Links
+
+"argus Manuals":http://www.qosient.com/argus/manuals.shtml
+
+h4. Command Line Quick Start
+
+Currently there is no help available for argus.
+
+h4. How to Get it Working
+
+* Open a console.
+* To start the ARGUS daemon execute the command: <pre>sh /etc/rc.d/rc.argus start</pre>
+* For live monitoring use the following command to connect to the daemon: <pre>ra -S 127.0.0.1</pre>
+* Generate some traffic with Firefox to get log entries.
+* To stop the ARGUS daemon execute the command: <pre>sh /etc/rc.d/rc.argus stop</pre>
+
+h4. Comments
