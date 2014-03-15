@@ -1,0 +1,9 @@
+=== Purpose
+ * netsed is a network packet stream editor.
+
+=== Links
+ * Homepage  http://silicone.homelinux.org/projects/netsed/ 
+
+=== Important install locations
+ 
+=== Example
