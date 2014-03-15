@@ -1,0 +1,20 @@
+h4. Version
+
+v0.9.13
+
+h4. Site
+
+"etherape.sourceforge.net":http://etherape.sourceforge.net/
+
+h4. Summary
+
+Real-time visualization of network traffic.
+
+h4. How to Get it Working
+
+* Start EtherApe through the KDE start menu.
+* EtherApe will go directly into monitoring mode.
+* Open Firefox and generate some network traffic. 
+* EtherApe will then visualize your network connections.
+
+h4. Comments
