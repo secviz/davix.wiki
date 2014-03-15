@@ -1,0 +1,31 @@
+h4. Version
+
+v2.9.2
+
+h4. Site
+
+"www.snort.org":http://www.snort.org/
+
+h4. Summary
+
+* Intrusion Detection System to analyze life traffic or network capture files.
+
+h4. Links
+
+"Snort Users Manual":http://s3.amazonaws.com/snort-org/www/assets/166/snort_manual.pdf
+"VRT":http://www.snort.org/vrt
+
+h4. Command Line Quick Start
+
+Currently there is no help available for snort.
+
+h4. How to Get it Working
+
+* Open a console.
+* To start the Snort daemon execute the command: <pre>sh /etc/rc.d/rc.snort start</pre>
+* The Snort alerts are recorded in a log file. To view the alerts, tail this log file with following command: <pre>tail -f /var/log/snort/eth0/alert</pre>
+* Open Firefox and access following URL: <pre>http://www.iplosion.com/davix/..%255..%255..%255..%255cmd.exe</pre>
+* In the snort alert log the attack should now be visible as Double Decoding Attack.
+* To stop the Snort daemon execute the command: <pre>sh /etc/rc.d/rc.snort stop</pre>
+
+h4. Comments
