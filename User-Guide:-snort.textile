@@ -8,7 +8,7 @@ h4. Site
 
 h4. Summary
 
-* Intrusion Detection System to analyze life traffic or network capture files.
+Intrusion Detection System to analyze life traffic or network capture files.
 
 h4. Links
 
