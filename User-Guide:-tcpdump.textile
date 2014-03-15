@@ -1,0 +1,31 @@
+h4. Version
+
+v4.2.1
+
+h4. Site
+
+"www.tcpdump.org":http://www.tcpdump.org/
+
+h4. Summary
+
+Command line tool for sniffing network traffic.
+
+h4. Links
+
+"tcpdump man":http://www.tcpdump.org/tcpdump_man.html
+
+h4. Command Line Quick Start
+
+<pre>
+Example:	tcpdump -i eth0 -w sniff.cap -s 0
+
+Manual:		tcpdump --help
+		man tcpdump
+</pre>
+
+h4. How to Get it Working
+
+* Open a console.
+* To capture network traffic into a file from the network interface eth0, use the following command: <pre>tcpdump -s0 -i eth0 -w test.cap</pre>
+
+h4. Comments
