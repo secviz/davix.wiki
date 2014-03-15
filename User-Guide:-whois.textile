@@ -1,0 +1,17 @@
+h4. Version
+
+v5.0.15
+
+h4. Site
+ 
+h4. Summary
+
+whois is a query and response protocol used for querying databases that store the registered users or assignees of an Internet resource.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for whois.
+
+h4. How to Get it Working
+
+h4. Comments
