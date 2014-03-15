@@ -1,0 +1,35 @@
+h4. Version
+
+v2.17.3
+
+h4. Site
+
+"oss.oetiker.ch/mrtg":http://oss.oetiker.ch/mrtg/
+
+h4. Summary
+
+Visualization of traffic load on network devices using SNMP queries.
+
+h4. Command Line Quick Start
+
+<pre>
+Example:	cfgmaker --global 'WorkDir: /tmp' \
+			--global 'Options[_]: bits,growright' \
+			--output /tmp/mrtg.cfg public@my.router.foo.bar
+
+		mrtg /tmp/mrtg.cfg
+		mrtg /tmp/mrtg.cfg
+		mrtg /tmp/mrtg.cfg
+
+		The result HTML page can be found in the WorkDir.
+</pre>
+
+h4. How to Get it Working
+
+* Open a console.
+* First you have to create a configuration file for you network device you want to monitor. In our example we have chosen 192.168.16.5.
+* To initialize the database we have to run the following mrtg command a couple of times. The error messages during the first two runs are normal.
+* Create a cron job which calls mrtg every now and then using the command: <pre>mrtg /tmp/mrtg.cfg</pre>
+* After a couple of runs open file:///tmp/192.168.16.5_1.html in Firefox to view the graph.
+
+h4. Comments
