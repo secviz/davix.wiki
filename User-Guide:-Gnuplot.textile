@@ -1,0 +1,25 @@
+h4. Version
+
+v4.4.3
+
+h4. Site
+
+"www.gnuplot.info":http://www.gnuplot.info/
+
+h4. Summary
+
+Generation of various types of charts. Mainly used for simple charting.
+
+h4. Links
+
+"Gnuplot Documentation":http://www.gnuplot.info/docs_4.6/gnuplot.pdf
+
+h4. How to Get it Working
+
+* Open a console.
+* Change to the following directory: <pre>cd /usr/local/share/gnuplot/demo/</pre>
+* Execute the following command: <pre>gnuplot</pre>
+* In the gnuplot command line enter: <pre>load "all.dem"</pre>
+* You can step through the different examples by pressing ENTER in the gnuplot command line window. You can stop the interactive tour by pressing Ctrl-C.
+
+h4. Comments
