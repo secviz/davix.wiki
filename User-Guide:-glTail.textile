@@ -1,0 +1,34 @@
+h4. Version
+
+h4. Site
+
+"www.fudgie.org":http://www.fudgie.org/ 
+
+h4. Summary
+
+Real-time visualization of web server traffic.
+
+h4. Command Line Quick Start
+
+<pre>
+Example:	gl_tail --new test.yaml
+		Modify test.yaml to your needs
+		gl_tail test.yaml
+
+Manual:		gl_tail --help
+</pre>
+
+h4. How to Get it Working
+
+* Open a console.
+* Start the Apache daemon by executing the command: <pre>sh /etc/rc.d/rc.httpd start</pre>
+* Start the SSH daemon by executing the command: <pre>sh /etc/rc.d/rc.sshd start</pre>
+* Execute the following command to generate a configuration file template: <pre>gl_tail --new foobar.yaml</pre>
+* Adjust the configuration file to your needs.
+* Execute the following command to start the visualization: <pre>gl_tail foobar.yaml</pre>
+* Open Firefox and access the URL http://127.0.0.1/ and press the reload button as much as you like.
+* In the glTail window the visualization should now appear.
+* To stop the SSH daemon execute the command: <pre>sh /etc/rc.d/rc.httpd stop</pre>
+* To stop the Apache daemon execute the command: <pre>sh /etc/rc.d/rc.httpd stop</pre>
+
+h4. Comments
