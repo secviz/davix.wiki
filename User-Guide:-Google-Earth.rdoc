@@ -1,9 +1,0 @@
-=== Purpose
- * Google Earth lets you fly anywhere on Earth to view satellite imagery, maps, terrain, 3D buildings, from galaxies in outer space to the canyons of the ocean.
-
-=== Links
- * Homepage http://www.google.com/earth/
-
-=== Important install locations
- 
-=== Example
