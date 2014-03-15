@@ -1,9 +1,0 @@
-=== Purpose
- * NSM-Console (Network Security Monitoring Console) is a framework for performing analysis on packet capture files. 
-
-=== Links
- * Homepage http://writequit.org/projects/nsm-console/
-
-=== Important install locations
- 
-=== Example

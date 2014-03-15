@@ -1,0 +1,19 @@
+h4. Version
+
+v0.7
+
+h4. Site
+ 
+"writequit.org/projects/nsm-console":http://writequit.org/projects/nsm-console/
+
+h4. Summary
+
+NSM-Console (Network Security Monitoring Console) is a framework for performing analysis on packet capture files.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for nsm-console.
+
+h4. How to Get it Working
+
+h4. Comments
