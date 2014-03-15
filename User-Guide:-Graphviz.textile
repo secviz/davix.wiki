@@ -1,0 +1,29 @@
+h4. Version
+
+v2.26.3
+
+h4. Site
+
+"www.graphviz.org":http://www.graphviz.org/
+
+h4. Summary
+
+Generation of two-dimensional of link graphs.
+
+h4. Links
+
+"Graphviz Documentation":http://www.graphviz.org/Documentation.php
+"Drawing graphs with dot":http://www.graphviz.org/pdf/dotguide.pdf
+"Drawing graphs with neato":http://www.graphviz.org/pdf/neatoguide.pdf
+
+h4. How to Get it Working
+
+* Open a console.
+* Generate a sample afterglow file with: <pre>echo -e "a,b\nc,d\nc,e" | afterglow.pl > test.dot</pre>
+* Execute the following command to start the interactive mode of neato: <pre>lneato</pre>
+* Right click on the window and select load graph.
+* In the file open dialog navigate to test.dot and open it.
+* Then the link graph is displayed.
+* Try the other options in the right click menu, e.g. birdseye view.
+
+h4. Comments
