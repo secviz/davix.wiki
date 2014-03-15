@@ -1,0 +1,21 @@
+h4. Version
+
+v0.6.3
+
+h4. Site
+
+"www.caida.org/tools/visualization/walrus":http://www.caida.org/tools/visualization/walrus/
+
+h4. Summary
+
+Visualization hierarchical data as three-dimensional link graphs.
+
+h4. How to Get it Working
+
+* Start Walrus through the KDE start menu.
+* In the window menu select File\Open.
+* In the file open dialog navigate to: <pre>/usr/local/share/walrus/samples</pre>
+* Open one of the graphs in this directory, e.g. champagne.graph.
+* In the window menu select Rendering\Start to display the graph.
+
+h4. Comments
