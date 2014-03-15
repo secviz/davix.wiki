@@ -1,0 +1,27 @@
+h4. Version
+
+v4.1.1
+
+h4. Site
+
+"www.cs.umd.edu/hcil/treemap":http://www.cs.umd.edu/hcil/treemap/
+
+h4. Summary
+
+Visualization of hierarchical data as treemaps.
+
+h4. Links
+
+"Treemap 4.1 Online Documentation":http://www.cs.umd.edu/hcil/treemap/doc4.1/toc.html
+
+h4. How to Get it Working
+
+* Start TreeMap through the KDE start menu.
+* The tool gives give a license warning that it can only be used for non commercial purposes. 
+If you agree to the license conditions press Agree, otherwise Exit.
+* In the file open dialog navigate to: <pre>/usr/local/share/treemap/data</pre>
+* Open one of the graphs in this directory, e.g. election-with-hierarchy.tm3.
+* The treemap is then rendered.
+* By clicking into single boxes you can drill down the hierarchy.
+
+h4. Comments
