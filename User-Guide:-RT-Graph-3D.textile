@@ -18,5 +18,6 @@ h4. How to Get it Working
 * On the RTG prompt of the client enter: <pre>edge a b</pre>
 * The linked graph should now be shown.
 * On the RTG prompt of the client enter: <pre>help</pre>
+* A list of possible commands is shown.
 
 h4. Comments
