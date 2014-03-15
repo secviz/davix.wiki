@@ -1,0 +1,19 @@
+h4. Version
+
+v1.5-7
+
+h4. Site
+ 
+"www.frenchfries.net/paul/tcpstat":http://www.frenchfries.net/paul/tcpstat/
+
+h4. Summary
+
+tcpstat reports certain network interface statistics much like vmstat does for system statistics. tcpstat gets its information by either monitoring a specific interface, or by reading previously saved tcpdump data from a file.
+
+h4. Command Line Quick Start
+
+Currently there is no help available for tcpstat.
+
+h4. How to Get it Working
+
+h4. Comments
