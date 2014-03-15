@@ -1,0 +1,40 @@
+h4. Version
+
+v2.1.0
+
+h4. Site
+
+"www.secdev.org/projects/scapy":http://www.secdev.org/projects/scapy/
+
+h4. Summary
+
+* Capture and manipulation of TCP/IP traffic.
+* Visualization of traceroutes.
+
+h4. Links
+
+"Scapy Quick Demo":http://www.secdev.org/projects/scapy/demo.html
+
+h4. Command Line Quick Start
+
+Currently there is no help available for scapy.
+
+h4. How to Get it Working
+
+h5. Example traceroute
+
+* Open a console.
+* Execute the command: <pre>scapy</pre>
+* Execute the following command to traceroute a series of hosts: <pre>res,unans =traceroute(["www.microsoft.com","www.cisco.com"],dport=[80,443],maxttl=20,retry=-2)</pre>
+* To plot the graph use the command: <pre>res.graph()</pre>
+* To generate a three-dimensional plot use the command: <pre>res.trace3D()</pre>
+
+h5. Example Sniffing
+
+Open a console.
+* Execute the command: <pre>scapy</pre>
+* Sniff some network traffic: <pre>p=sniff(count=50)</pre>
+* Plot some statistics using the command: <pre>p.plot(lambda x:len(x))</pre>
+* The graph is plotted.
+
+h4. Comments
