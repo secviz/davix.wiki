@@ -1,0 +1,22 @@
+h4. Version
+
+v0.1
+
+h4. Site
+
+"www.secdev.org/projects/rtgraph3d":http://www.secdev.org/projects/rtgraph3d/
+
+h4. Summary
+
+Real-time 3D visualization of linked graphs.
+
+h4. How to Get it Working
+
+* Start RT Graph 3D Server through the KDE start menu.
+* Wait until the window named RealTime Graph 3D appears.
+* Start RT Graph 3D Client through the KDE start menu.
+* On the RTG prompt of the client enter: <pre>edge a b</pre>
+* The linked graph should now be shown.
+* On the RTG prompt of the client enter: <pre>help</pre>
+
+h4. Comments

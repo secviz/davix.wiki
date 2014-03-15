@@ -1,9 +1,0 @@
-=== Purpose
- * RTgraph3D will let you create dynamic graphs in 3D as a DBus service.
-
-=== Links
- * Homepage http://www.secdev.org/projects/rtgraph3d/
-
-=== Important install locations
- 
-=== Example
