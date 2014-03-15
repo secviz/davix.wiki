@@ -1,0 +1,29 @@
+h4. Version
+
+v3.0.3
+
+h4. Site
+
+"www.r-project.org":http://www.r-project.org/
+
+h4. Summary
+
+Tool for statistical analysis that offers a great variety of graphing capabilities.
+
+h4. Links
+
+"An Introduction to R":http://cran.r-project.org/doc/manuals/r-release/R-intro.html
+
+h4. How to Get it Working
+
+* Start R Project through the KDE start menu.
+* After receiving the R command prompt you can start the demo by executing: <pre>demo(graphics())</pre>
+* Step through the demo by pressing ENTER.
+* When you are back on the R command prompt you can start R Commander by executing the command: <pre>library("Rcmdr")</pre>
+* To load some sample data set select in the window menu Data\Data in packages\Read data set from an attached package...
+* Double click on the entry datasets.
+* To visualize, select Graph\Histogram... in the main window menu.
+* In the Histogram configuration dialog select the variable you want to visualize, e.g. height, and then acknowledge the dialog.
+* The histogram is now plotted.
+
+h4. Comments
