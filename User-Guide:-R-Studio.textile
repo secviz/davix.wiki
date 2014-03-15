@@ -1,0 +1,15 @@
+h4. Version
+
+v0.98
+
+h4. Site
+ 
+"www.rstudio.com":https://www.rstudio.com/
+
+h4. Summary
+
+RStudio is the premier integrated development environment for R.
+
+h4. How to Get it Working
+
+h4. Comments
