@@ -12,7 +12,7 @@ Real-time visualization of network traffic.
 
 h4. How to Get it Working
 
-* Start EtherApe through the KDE start menu.
+* Start EtherApe : Applications | DAVIX | Capture | EitherApe | EtherApe
 * EtherApe will go directly into monitoring mode.
 * Open Firefox and generate some network traffic. 
 * EtherApe will then visualize your network connections.
