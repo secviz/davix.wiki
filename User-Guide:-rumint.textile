@@ -14,7 +14,7 @@ h4. How to Get it Working
 
 * Since rumint is running in Wine, it is not possible to capture live network traffic. 
 Therefore you have to capture the traffic with Wireshark or tcpdump.
-* Start rumint through the KDE start menu.
+* Start rumint : Applications | DAVIX | Visualize | rumint | rumint 2.14.
 * In the window menu select File\Load PCAP Dataset.
 * In the file open dialog navigate to your capture file and open it.
 * In the window menu select View\Scatter Plot and then View\Parallel Plot.
