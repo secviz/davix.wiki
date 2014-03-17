@@ -16,7 +16,7 @@ h4. Links
 
 h4. How to Get it Working
 
-* Start GUESS through the KDE start menu.
+* Start GUESS : Applications | DAVIX| Visualize | GUESS | GUESS
 * Click the button Load GDF/GraphML.
 * In the file dialog click the browse button (the one with the three dots) and navigate to: <pre>/usr/local/share/guess/</pre>
 * In the drop down list Files of Type select All Files.
