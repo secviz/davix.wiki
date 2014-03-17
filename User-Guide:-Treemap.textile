@@ -16,7 +16,7 @@ h4. Links
 
 h4. How to Get it Working
 
-* Start TreeMap through the KDE start menu.
+* Start TreeMap : Applications | DAVIX | Visualize | Treemap | Treemap
 * The tool gives give a license warning that it can only be used for non commercial purposes. 
 If you agree to the license conditions press Agree, otherwise Exit.
 * In the file open dialog navigate to: <pre>/usr/local/share/treemap/data</pre>
