@@ -16,7 +16,7 @@ h4. Links
 
 h4. How to Get it Working
 
-* Start Wireshark through the KDE start menu.
+* Start Wireshark : Applications | DAVIX | Capture | Wireshark | Wireshark.
 * Select menu Capture\Options.
 * In the field Interface select the network interface you want to sniff.
 * Press the Start button.
