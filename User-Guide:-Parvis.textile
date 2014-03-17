@@ -17,7 +17,7 @@ h4. Links
 
 h4. How to Get it Working
 
-* Start Parvis through the KDE start menu.
+* Start Parvis : Applications | DAVIX | Visualize | Parvis | Parvis
 * In the window menu select File\Open.
 * In the file open dialog navigate to: <pre>/usr/local/share/parvis/data</pre>
 * Open one of the graphs in this directory, e.g. voyager.stf.
