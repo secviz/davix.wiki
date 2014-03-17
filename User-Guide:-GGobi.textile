@@ -16,7 +16,7 @@ h4. Links
 
 h4. How to Get it Working
 
-* Start GGobi through the KDE start menu.
+* Start GGobi : Applications | DAVIX | Visualize | GGobi | GGobi
 * In the file open dialog navigate to: <pre>/usr/local/share/ggobi/data</pre>
 * Open one of the graphs in this directory, e.g. Shipman.csv
 * In the window menu select Display\New Parallel Coordinate Display.
