@@ -12,7 +12,7 @@ Visualization hierarchical data as three-dimensional link graphs.
 
 h4. How to Get it Working
 
-* Start Walrus through the KDE start menu.
+* Start Walrus : Applications | DAVIX | Visualize | Walrus | Walrus
 * In the window menu select File\Open.
 * In the file open dialog navigate to: <pre>/usr/local/share/walrus/samples</pre>
 * Open one of the graphs in this directory, e.g. champagne.graph.
