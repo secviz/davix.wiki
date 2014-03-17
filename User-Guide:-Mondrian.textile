@@ -12,7 +12,7 @@ Generation and display of a variety of charts that are linked.
 
 h4. How to Get it Working
 
-* Start Mondrian through the KDE start menu.
+* Start Mondrian : Applications | DAVIX | Visualization| Mondrian | Mondrian.
 * From the window menu select File\Open and open any one of the files found in the directory /usr/local/share/mondrian/, e.g. Pollen.txt.
 * In the Mondrian main window select any columns you like.
 * In the window menu select Plot\Histogram. Two histogram windows should appear.
