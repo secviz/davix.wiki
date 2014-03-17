@@ -16,7 +16,7 @@ h4. Links
 
 h4. How to Get it Working
 
-* Start R Project through the KDE start menu.
+* Start R Project : Applications | DAVIX | Visualize | R Project | R.
 * After receiving the R command prompt you can start the demo by executing: <pre>demo(graphics())</pre>
 * Step through the demo by pressing ENTER.
 * When you are back on the R command prompt you can start R Commander by executing the command: <pre>library("Rcmdr")</pre>
