@@ -1,7 +1,3 @@
-h4. Version
-
-v0.98
-
 h4. Site
  
 "www.rstudio.com":https://www.rstudio.com/
