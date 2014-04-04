@@ -1,7 +1,3 @@
-h4. Version
-
-v7.6.1
-
 h4. Site
  
 "www.rsyslog.com":http://www.rsyslog.com/
