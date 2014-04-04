@@ -1,7 +1,3 @@
-h4. Version
-
-v2.41
-
 h4. Site
 
 "ploticus.sourceforge.net":http://ploticus.sourceforge.net/
