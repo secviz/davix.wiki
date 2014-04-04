@@ -1,5 +1,3 @@
-h4. Version
-
 h4. Site
 
 "www.fudgie.org":http://www.fudgie.org/ 
