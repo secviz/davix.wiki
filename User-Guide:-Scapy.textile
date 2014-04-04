@@ -1,7 +1,3 @@
-h4. Version
-
-v2.1.0
-
 h4. Site
 
 "www.secdev.org/projects/scapy":http://www.secdev.org/projects/scapy/
