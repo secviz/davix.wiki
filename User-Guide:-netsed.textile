@@ -1,7 +1,3 @@
-h4. Version
-
-v1.00
-
 h4. Site
  
 "silicone.homelinux.org/projects/netsed":http://silicone.homelinux.org/projects/netsed/ 
