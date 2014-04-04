@@ -1,7 +1,3 @@
-h4. Version
-
-v3.0.3
-
 h4. Site
 
 "www.r-project.org":http://www.r-project.org/
