@@ -1,7 +1,3 @@
-h4. Version
-
-v1.45
-
 h4. Site
  
 "ngrep.sourceforge.net":http://ngrep.sourceforge.net/
