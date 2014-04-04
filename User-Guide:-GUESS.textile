@@ -1,7 +1,3 @@
-h4. Version
-
-v1.0.3
-
 h4. Site
 
 "graphexploration.cond.org":http://graphexploration.cond.org/index.html
