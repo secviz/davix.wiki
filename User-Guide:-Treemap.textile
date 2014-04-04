@@ -1,7 +1,3 @@
-h4. Version
-
-v4.1.1
-
 h4. Site
 
 "www.cs.umd.edu/hcil/treemap":http://www.cs.umd.edu/hcil/treemap/
