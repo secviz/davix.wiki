@@ -1,7 +1,3 @@
-h4. Version
-
-v0.9.3
-
 h4. Site
 
 "www.cs.ru.ac.za/research/g02v2468/inetvis.html":http://www.cs.ru.ac.za/research/g02v2468/inetvis.html
