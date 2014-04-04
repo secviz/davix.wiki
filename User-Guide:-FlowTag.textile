@@ -1,7 +1,3 @@
-h4. Version
-
-v2.0.5
-
 h4. Site
  
 "chrislee.dhs.org/projects/flowtag.html":http://chrislee.dhs.org/projects/flowtag.html
