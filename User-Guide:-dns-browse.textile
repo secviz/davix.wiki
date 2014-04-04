@@ -1,7 +1,3 @@
-h4. Version
-
-v1.9
-
 h4. Site
  
 "packages.debian.org/sid/dns-browse":https://packages.debian.org/sid/dns-browse
