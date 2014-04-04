@@ -1,7 +1,3 @@
-h4. Version
-
-v4.4.3
-
 h4. Site
 
 "www.gnuplot.info":http://www.gnuplot.info/
