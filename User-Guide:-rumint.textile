@@ -1,7 +1,3 @@
-h4. Version
-
-v2.14
-
 h4. Site
 
 "www.rumint.org":http://www.rumint.org/
