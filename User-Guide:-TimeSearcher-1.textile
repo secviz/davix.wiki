@@ -1,7 +1,3 @@
-h4. Version
-
-v1.3.7
-
 h4. Site
 
 "www.cs.umd.edu/hcil/timesearcher":http://www.cs.umd.edu/hcil/timesearcher/
