@@ -1,7 +1,3 @@
-h4. Version
-
-v3.1.2
-
 h4. Site
 
 "www3.labri.fr/perso/auber/projects/tulip":http://www3.labri.fr/perso/auber/projects/tulip/
