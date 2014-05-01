@@ -1,13 +1,15 @@
 h4. Introduction
 
-This guide will describe the requirements and setup process of DAVIX using the installation scripts located in the "DAVIX Repository":https://github.com/secviz/davix.
+This guide describes the requirements and setup process of DAVIX using the installation scripts located in the "DAVIX Repository": https://github.com/secviz/davix.
 
-The installation scripts will install all of the core components necessary to run the tools in the DAVIX 2014 toolset and set up a _davix_ user from which to run the tools. It is recommended you create a VM for this purpose to avoid compatibility issues.
+The installation scripts will install all of the core components necessary to run the tools in the DAVIX 2014 toolset and set up a _davix_ user from which to run the tools. Note that we also modify a bunch of other things on your system (see below).
+
+We recommend that you create a clean virtual machine for this purpose to avoid compatibility issues.
 
 h4. Environment Requirements
 
-* Ubuntu 13.10 (saucy)
-* root privileges
+* Ubuntu 13.10 Desktop (saucy)
+* root access to your Ubuntu instance
 
 h4. Installation
 
@@ -20,4 +22,8 @@ You will encounter a number of prompts throughout the process which you will hav
 
 h4. DAVIX Use
 
-Log in using the _davix_ user account. 
+Log in using the _davix_ user account. The password is _davix_. Yes, just like the username.
+
+h4. What the Installer Does
+
+TBD
