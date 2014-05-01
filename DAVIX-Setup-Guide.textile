@@ -1,1 +1,23 @@
-This will contain information on how to run DAVIX. 
+h4. Introduction
+
+This guide will describe the requirements and setup process of DAVIX using the installation scripts located in the "DAVIX Repository":https://github.com/secviz/davix.
+
+The installation scripts will install all of the core components necessary to run the tools in the DAVIX 2014 toolset and set up a _davix_ user from which to run the tools. It is recommended you create a VM for this purpose to avoid compatibility issues.
+
+h4. Environment Requirements
+
+* Ubuntu 13.10 (saucy)
+* root privileges
+
+h4. Installation
+
+Download the davix-install-all.sh script from the repository at "https://github.com/secviz/davix/tree/master/install/davix-install-all.sh":https://github.com/secviz/davix/tree/master/install/davix-install-all.sh
+
+From the command line run the script using root with the following command:
+<pre><code>sh davix-install-all.sh</code></pre>
+
+You will encounter a number of prompts throughout the process which you will have to respond to accordingly. 
+
+h4. DAVIX Use
+
+Log in using the _davix_ user account. 
