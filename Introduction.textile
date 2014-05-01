@@ -1,0 +1,3 @@
+Need help understanding gigabytes of logs? Your OS performance metrics do not make sense? You want to analyze your SAP user permissions? Then DAVIX, the toolset for visualizing IT data, is your answer!
+
+DAVIX - the Data Analysis & Visualization Linux® - brings the most important free tools for data processing and visualization to your desk. There is no hassle with installing an operating system or struggle to build the necessary tools to get started with visualization. You can completely dedicate your time to data analysis.
