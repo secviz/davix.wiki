@@ -34,4 +34,10 @@ Log in using the _davix_ user account. The password is _davix_. Yes, just like t
 
 h4. What the Installer Does
 
-TBD
+*We strongly recommend you do not run these scripts against your working environment.*
+
+The installer does the following:
+* Creates a _davix_ user
+* Fetches a series of packages from Ubuntu's APT
+* Installs a number of other tools
+* Creates custom menus and directories for the _davix_ user
