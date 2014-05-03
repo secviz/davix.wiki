@@ -13,10 +13,11 @@ h4. Environment Requirements
 
 h4. Installation
 
-Download the davix-install-all.sh script from the repository at "https://github.com/secviz/davix/tree/master/install/davix-install-all.sh":https://github.com/secviz/davix/tree/master/install/davix-install-all.sh
+From the command line download the _davix-install-all_ script:
+<pre><code>wget https://raw.githubusercontent.com/secviz/davix/master/install/davix-install-all.sh</code></pre>
 
 From the command line run the script using root with the following command:
-<pre><code>sh davix-install-all.sh</code></pre>
+<pre><code>bash ./davix-install-all.sh</code></pre>
 
 You will encounter a number of prompts throughout the process which you will have to respond to accordingly. 
 * You will be prompted to select either gdm or lightdm; defaults to "lightdm".
@@ -27,6 +28,7 @@ You will encounter a number of prompts throughout the process which you will hav
 * You will be prompted to configure the prelude-manager database; defaults to "Yes".
 * You will then be prompted for the database to use with prelude-manager; choose mysql. Enter the passwords for mysql when prompted.
 * You will be prompted about automatically configuring Chart Director; defaults to "yes". 
+* You will be prompted to run a live test for Crypt library; accept default. 
 
 h4. DAVIX Use
 
@@ -40,4 +42,5 @@ The installer does the following:
 * Creates a _davix_ user
 * Fetches a series of packages from Ubuntu's APT
 * Installs a number of other tools
-* Creates custom menus and directories for the _davix_ user
+* Creates custom menus and directories for the DAVIX 2014 toolset
+* Turns off a number of service to harden your install
