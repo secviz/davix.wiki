@@ -43,4 +43,4 @@ The installer does the following:
 * Fetches a series of packages from Ubuntu's APT
 * Installs a number of other tools
 * Creates custom menus and directories for the DAVIX 2014 toolset
-* Turns off a number of service to harden your install
+* Turns off a number of services to harden your install
