@@ -6,6 +6,12 @@ h4. Summary
 
 Visualization of traffic load on network devices using SNMP queries.
 
+h4. Setup Steps
+
+MRTG is run as a cron job so you will have to modify a file to get it working. 
+* Access /etc/cron/mrtg 
+* Remove the # at the beginning of the line
+
 h4. Command Line Quick Start
 
 <pre>
