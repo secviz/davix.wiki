@@ -2,7 +2,7 @@ h4. Introduction
 
 This guide describes the requirements and setup process of DAVIX using the installation scripts located in the "DAVIX Repository": https://github.com/secviz/davix.
 
-The installation scripts will install all of the core components necessary to run the tools in the DAVIX 2014 toolset and set up a _davix_ user from which to run the tools. Note that we also modify a bunch of other things on your system (see below).
+The installation scripts will install all of the core components necessary to run the tools in the DAVIX 2014 toolset and set up a _davix_ user from which to run the tools. Note that we also modify a bunch of other things on your system (see below) and you will have to run these scripts as _root_. 
 
 We recommend that you create a clean virtual machine for this purpose to avoid compatibility issues.
 
@@ -13,10 +13,10 @@ h4. Environment Requirements
 
 h4. Installation
 
-From the command line download the _davix-install-all_ script:
+Using _root_, from the command line download the _davix-install-all_ script:
 <pre><code>wget https://raw.githubusercontent.com/secviz/davix/master/install/davix-install-all.sh</code></pre>
 
-From the command line run the script using root with the following command:
+Using _root_, from the command line run the script using root with the following command:
 <pre><code>bash ./davix-install-all.sh</code></pre>
 
 You will encounter a number of prompts throughout the process which you will have to respond to accordingly. 
