@@ -13,7 +13,7 @@ h4. Links
 h4. How to Get it Working
 
 * Start Cytoscape : Applications | DAVIX | Visualize | Cytoscape | Cytoscape
-* In the file open dialog navigate to: <pre>/usr/local/share/cytoscape/sampleData</pre>
+* In the file open dialog navigate to: <pre>/home/davix/samples/cytoscape</pre>
 * Open the sample graph in this directory, e.g. galFiltered.cys
 * The data is then rendered.
 
