@@ -10,7 +10,7 @@ h4. How to Get it Working
 
 * Start Walrus : Applications | DAVIX | Visualize | Walrus | Walrus
 * In the window menu select File\Open.
-* In the file open dialog navigate to: <pre>/usr/local/share/walrus/samples</pre>
+* In the file open dialog navigate to: <pre>/home/davix/samples/walrus</pre>
 * Open one of the graphs in this directory, e.g. champagne.graph.
 * In the window menu select Rendering\Start to display the graph.
 
