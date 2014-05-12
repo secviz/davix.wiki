@@ -1,0 +1,94 @@
+h4. Capture
+
+"Argus":http://qosient.com/argus/index.htm
+"NFDUMP":http://nfdump.sourceforge.net/
+"Passive Asset Detection System (PADS)":http://passive.sourceforge.net/
+"p0f":http://lcamtuf.coredump.cx/p0f.shtml
+"Scapy":http://www.secdev.org/projects/scapy/
+"Snort":http://www.snort.org/
+"syslog-ng":http://www.balabit.com/network-security/syslog-ng/
+"tcpdump/libpcap":http://www.tcpdump.org/
+"Wireshark":http://www.wireshark.org/
+
+
+h4. Process
+
+"AfterGlow":http://afterglow.sourceforge.net/
+"Argus":http://qosient.com/argus/index.htm
+"Chaosreader":http://chaosreader.sourceforge.net/
+"GeoIP":http://www.maxmind.com/app/ip-location
+"gwhois":http://freshmeat.net/projects/gwhois/
+"NFDUMP":http://nfdump.sourceforge.net/
+"Passive Asset Detection System (PADS)":http://passive.sourceforge.net/
+"Scapy":http://www.secdev.org/projects/scapy/
+"tcpreplay":http://tcpreplay.synfin.net/trac/
+
+
+h4. Visualize 
+
+"AfterGlow":http://afterglow.sourceforge.net/
+"ChartDirector":http://www.advsofteng.com/
+"Cytoscape":http://www.cytoscape.org/
+"EtherApe":http://etherape.sourceforge.net/
+"GGobi":http://www.ggobi.org/
+"glTail":http://www.fudgie.org/
+"GNUplot":http://www.gnuplot.info/
+"Graphviz":http://www.graphviz.org/
+"GUESS":http://graphexploration.cond.org/
+"InetVis":http://www.cs.ru.ac.za/research/g02v2468/inetvis.html
+"Mondrian":http://rosuda.org/Mondrian/
+"MRTG":http://oss.oetiker.ch/mrtg/
+"Parvis":http://home.subnet.at/flo/mv/parvis/
+"Ploticus":http://ploticus.sourceforge.net/
+"Processing":http://processing.org/
+"R Project":http://www.r-project.org/
+"RRDtool":http://oss.oetiker.ch/rrdtool/
+"RT Graph 3D":http://www.secdev.org/projects/rtgraph3d/
+"rumint":http://www.rumint.org/
+"Scapy":http://www.secdev.org/projects/scapy/
+"Timesearcher":http://www.cs.umd.edu/hcil/timesearcher/
+"tnv":http://tnv.sourceforge.net/
+"Treemap":http://www.cs.umd.edu/hcil/treemap/
+"Tulip":http://www3.labri.fr/perso/auber/projects/tulip/
+"Walrus":http://www.caida.org/tools/visualization/walrus/
+
+
+h4. Visualize (Libraries)
+
+"Library Listings 1":http://www.manageability.org/blog/stuff/open-source-graph-network-visualization-in-java/view
+"Library Listings 2":http://networkviz.sourceforge.net/
+"Boost Graph Library":http://www.boost.org/doc/libs/1_35_0/libs/graph/doc/index.html
+"Cewolf":http://cewolf.sourceforge.net/new/index.html
+"GINY":http://csbi.sourceforge.net/
+"Grappa":http://www.research.att.com/~john/Grappa/
+"InfoVis Toolkit":http://ivtk.sourceforge.net/
+"JFreeChart":http://www.jfree.org/jfreechart/
+"JGraph":http://www.jgraph.com/
+"JGraphT":http://jgrapht.sourceforge.net/
+"JUNG":http://jung.sourceforge.net/
+"OpenJGraph":http://openjgraph.sourceforge.net/
+"Piccolo Toolkit":http://www.cs.umd.edu/hcil/piccolo/
+"prefuse":http://prefuse.org/
+
+
+h4. Visualize (Online)
+
+"Chart Chooser":http://chartchooser.juiceanalytics.com/
+"FlightAware - Live Flight Tracker":http://flightaware.com/live/
+"Many Eyes":http://www.many-eyes.com
+"newsmap":http://www.marumushi.com/apps/newsmap/newsmap.cfm
+"Switzerland Air Traffic":http://radar.zhaw.ch/radar.html
+"Swivel":http://www.swivel.com/
+"Google Chart API":http://code.google.com/apis/chart/
+"Google Earth":http://earth.google.com/
+"Google Earth KML Documentation":http://code.google.com/apis/kml/documentation/
+"Google Maps":http://maps.google.com/
+"Google Maps API":http://code.google.com/apis/maps/index.html
+"Google Visualization API":http://code.google.com/apis/visualization/
+
+
+h4. Blogs
+
+"geek00l - When {Puffy} Meets RedDevil":http://www.iplosion.com/
+"SecViz.org":http://www.secviz.org
+"vizSEC.org":http://www.vizsec.org/
