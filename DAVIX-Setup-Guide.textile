@@ -8,7 +8,7 @@ We recommend that you create a clean virtual machine for this purpose to avoid c
 
 h4. Environment Requirements
 
-* Ubuntu 13.10 Desktop (saucy)
+* Ubuntu 13.10 Server (saucy)
 * root access to your Ubuntu instance
 
 h4. Installation
@@ -20,9 +20,8 @@ Using _root_, from the command line run the script using root with the following
 <pre><code>bash ./davix-install-all.sh</code></pre>
 
 You will encounter a number of prompts throughout the process which you will have to respond to accordingly. 
-* You will be prompted to select either gdm or lightdm; defaults to "lightdm".
 * You will be prompted to accept EULAs or receive other prompts as the script runs; review and accept accordingly.
-* You will be prompted to create a new password for the mysql root user; specify "davix" for the password.
+* (I believe this is done automatically now) You will be prompted to create a new password for the mysql root user; specify "davix" for the password.
 * You will be asked if you want to make your MRTG config file readable only by root; defaults to "Yes".
 * You will be prompted for an IP address range when configuring snort; configure as desired or accept the default.
 * You will be prompted to configure the prelude-manager database; defaults to "Yes".
