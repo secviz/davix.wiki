@@ -24,11 +24,11 @@ Manual:		afterglow.pl -h
 h4. How to Get it Working
 
 * Open a console.
-* First a CSV file of sniffed network traffic has to be generated using the command: <pre>tcpdump -vttttnneli eth0 | tcpdump2csv.pl "sip dip dport" > sniff.csv</pre>
+* First a CSV file of sniffed network traffic has to be generated using the command: <pre>tshark -i eth0 -e ip.src -e ip.dst -e tcp.dstport -Tfields -Eseparator=, -Y ip > sniff.csv</pre>
 * Open Firefox and do some extended surfing.
-* Press Ctrl-C in the console window where tcpdump is running.
-* To transform the CSV file to a GraphViz dot file execute: <pre>cat sniff.csv | afterglow.pl > sniff.dot</pre>
+* Press Ctrl-C in the console window where tshark is running.
+* To transform the CSV file to a GraphViz dot file execute: <pre>cat sniff.csv | afterglow > sniff.dot</pre>
 * To render the sniff.dot into a GIF file use the command: <pre>neato -Tpng -o sniff.png sniff.dot</pre>
-* To view the result open GQview with command: <pre>gqview</pre>
+* To view the result open an image viewer with command: <pre>gnome-open sniff.png</pre>
 
 h4. Comments
