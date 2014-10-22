@@ -10,15 +10,15 @@ h4. Summary
 
 h4. Links
 
-"AfterGlow 1.x Manual":http://afterglow.sourceforge.net/manual.html
+"AfterGlow Manual":http://afterglow.sourceforge.net/manual.html
 
 h4. Command Line Quick Start
 
 <pre>
 Example:	echo -e "a,b\nc,d\nc,e" > test.csv
-		cat test.csv | afterglow.pl | neato -Tgif -o test.gif
+		cat test.csv | afterglow | neato -Tgif -o test.gif
 
-Manual:		afterglow.pl -h
+Manual:		afterglow -h
 </pre>
 
 h4. How to Get it Working
