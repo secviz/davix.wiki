@@ -17,9 +17,9 @@ Currently there is no help available for argus.
 h4. How to Get it Working
 
 * Open a console.
-* To start the ARGUS daemon execute the command: <pre>sh /etc/rc.d/rc.argus start</pre>
-* For live monitoring use the following command to connect to the daemon: <pre>ra -S 127.0.0.1</pre>
+* Run a tcpdump for a sample pcap file: <pre>tcpdump -vttttnneli eth0 -w sample.pcap</pre>
 * Generate some traffic with Firefox to get log entries.
-* To stop the ARGUS daemon execute the command: <pre>sh /etc/rc.d/rc.argus stop</pre>
+* Using argus to read the pcap file and parse it with Argus Reader: <pre>argus -r sample.pcap -w - | ra -r - -nn -s saddr daddr -c, > sample.csv
+* You can also use afterglow and neato to render a picture right away: <pre>argus -r sample.pcap -w - | ra -r - -nn -s saddr daddr -c, | afterglow.pl -t | neato -Tgif -o sample.gif</pre>
 
 h4. Comments
