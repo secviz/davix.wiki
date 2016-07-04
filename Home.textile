@@ -3,9 +3,9 @@ Welcome to the DAVIX wiki!
 h3. General Information
 
 * "Introduction":Introduction
-* "DAVIX Setup Guide":https://github.com/secviz/davix/wiki/DAVIX-Setup-Guide
-* "Contributor Guide":https://github.com/secviz/davix/wiki/DAVIX-Contributor-Guide
-* "Resources":https://github.com/secviz/davix/wiki/Resources
+* "DAVIX Setup Guide":DAVIX-Setup-Guide
+* "Contributor Guide":DAVIX-Contributor-Guide
+* "Resources":Resources
 
 h3. User Guides
 
