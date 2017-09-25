@@ -1,6 +1,7 @@
 h4. Site
 
-"www.cs.ru.ac.za/research/g02v2468/inetvis.html":http://www.cs.ru.ac.za/research/g02v2468/inetvis.html
+Legacy: "www.cs.ru.ac.za/research/g02v2468/inetvis.html":http://www.cs.ru.ac.za/research/g02v2468/inetvis.html
+New 2.x "https://github.com/yestinj/inetvis":https://github.com/yestinj/inetvis
 
 h4. Summary
 
@@ -12,5 +13,6 @@ h4. How to Get it Working
 * In the InetVis Control Panel select the menu Mode\Monitor Local Host. Due to a bug in the application you have to select the menu even when the flag is already set. Otherwise you will not be able to monitor live traffic.
 * Then open the browser and do some surfing in the Internet. 
 * In the 3D scatter plot window you will see dots appear.
+* Version 2.x supports modern Qt5.x systems
 
 h4. Comments
